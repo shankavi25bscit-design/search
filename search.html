@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Search Box Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f4f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .search-container {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    input[type="text"] {
+      width: 250px;
+      padding: 10px;
+      margin-right: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 15px;
+      background: #0066cc;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #004999;
+    }
+  </style>
+</head>
+<body>
+  <div class="search-container">
+    <h2>Search</h2>
+    <!-- Replace YOUR_EMAIL with your actual email -->
+    <form action="https://formsubmit.io/send/YOUR_EMAIL" method="POST">
+      <input type="text" name="search_query" placeholder="Type your search..." required>
+      <button type="submit">Submit</button>
+      <!-- Prevent spam -->
+      <input name="_redirect" type="hidden" value="https://thankyoupage.com">
+      <input name="_formsubmit_id" type="text" style="display:none">
+    </form>
+  </div>
+</body>
+</html>
